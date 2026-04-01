@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+.idea/
+.pytest_cache/
+test-results/
+playwright-report/
+reports/
+.ruff_cache/
+htmlcov/
